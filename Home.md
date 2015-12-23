@@ -1,1 +1,3 @@
-Welcome to the carbon wiki!
+Welcome to the Carbon wiki!
+
+Releases can be downloaded [[here|Releases]].
